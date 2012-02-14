@@ -1,1 +1,2 @@
-Welcome to the (pretty much empty) **emcee** wiki!
+* [Contributors](Contributors)
+* [Compatibility](Compatibility)
