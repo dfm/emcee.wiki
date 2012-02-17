@@ -5,4 +5,5 @@
 
 ### Comments on [the document](http://arxiv.org/abs/1202.3665)
 
+* [Jo Bovy](https://github.com/jobovy)
 * Eric Agol
