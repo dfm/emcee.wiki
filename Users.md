@@ -1,2 +1,2 @@
-* Dan Foreman-Mackey --- (dfm)[https://github.com/dfm]
+* Dan Foreman-Mackey --- [dfm](https://github.com/dfm)
 * Add your name to this list...
