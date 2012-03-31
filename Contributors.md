@@ -4,7 +4,8 @@
 * Alex Conley (Colorado)
 * Your name here?
 
-### Comments on [the document](http://arxiv.org/abs/1202.3665)
+### Comments on [the document](http://arxiv.org/abs/1202.3665) and [the docs](http://danfm.ca/emcee)
 
 * [Jo Bovy](https://github.com/jobovy)
-* Eric Agol
+* Eric Agol (UW)
+* John Gizis (Delaware)
