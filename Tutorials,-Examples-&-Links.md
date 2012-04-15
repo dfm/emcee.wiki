@@ -1,0 +1,1 @@
+* Example of how to use `emcee` with [pyspeckit](http://pyspeckit.bitbucket.org/) - http://pyspeckit.bitbucket.org/html/sphinx/example_pymc.html
