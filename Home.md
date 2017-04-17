@@ -1,4 +1,4 @@
-## emcee 2.3 release
+## Plans for emcee 2.3 release
 
 ### Major breaking changes
 
