@@ -18,6 +18,6 @@
 ### Docs
 
 - [ ] Turn off those annoying coverage comments!!
-- [ ] Move to RTDs for better versioning
+- [x] Move to RTDs for better versioning
 - [ ] Add more complete discussion of autocorrelation time analysis and alternative methods
-- [ ] Implement [open source best practices](https://opensource.guide/best-practices/)
+- [x] Implement [open source best practices](https://opensource.guide/best-practices/)
